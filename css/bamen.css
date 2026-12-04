@@ -124,7 +124,7 @@
   background: var(--kami-light, #FAF6EE); border: 2px solid var(--line);
   color: var(--sumi); text-decoration: none;
 }
-.bamen-pager-btn.is-next { text-align: right; }
+.bamen-pager-btn.is-next .bamen-pager-dir { align-self: flex-end; }  /* 右寄せの文は「…」が出ずに切れるので、題と日付は左寄せ(12/4 Fable) */
 .bamen-pager-btn:hover { border-color: var(--kaede); color: var(--sumi); }
 .bamen-pager-dir { font-family: var(--font-display); font-weight: 900; font-size: 17px; letter-spacing: .04em; }
 .bamen-pager-btn:hover .bamen-pager-dir { color: var(--kaede); }
