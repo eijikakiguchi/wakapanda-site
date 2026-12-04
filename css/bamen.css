@@ -112,3 +112,56 @@
 .bamen-year { margin: 30px auto 14px; font-family: var(--font-display); font-weight: 900; font-size: 22px; letter-spacing: .06em; }
 .bamen-year:first-of-type { margin-top: 0; }
 .bamen-year small { margin-left: 10px; font-size: 14px; font-weight: 700; color: var(--sumi-soft); }
+
+/* ===== 健診の直し5〜7(2026-12-04) ===== */
+/* 5 動画のすぐ下の「前の場面/次の場面」 */
+.bamen-pager { margin: 0 0 1.4em; }
+.bamen-pager-pos { margin: 0 0 .5em; font-size: 14px; color: var(--sumi-soft); }
+.bamen-pager-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.bamen-pager-btn {
+  display: flex; flex-direction: column; gap: 2px; min-width: 0;
+  padding: 10px 14px 12px; border-radius: 16px;
+  background: var(--kami-light, #FAF6EE); border: 2px solid var(--line);
+  color: var(--sumi); text-decoration: none;
+}
+.bamen-pager-btn.is-next { text-align: right; }
+.bamen-pager-btn:hover { border-color: var(--kaede); color: var(--sumi); }
+.bamen-pager-dir { font-family: var(--font-display); font-weight: 900; font-size: 17px; letter-spacing: .04em; }
+.bamen-pager-btn:hover .bamen-pager-dir { color: var(--kaede); }
+.bamen-pager-date { font-size: 13px; color: var(--sumi-soft); line-height: 1.5; }
+.bamen-pager-name {
+  font-size: 14px; line-height: 1.55; overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.bamen-pager-btn.is-list { background: transparent; border-style: dashed; justify-content: center; }
+
+/* 5 歌の行はボタンに(文字リンクに埋もれていた) */
+.bamen-song { margin: 0 0 1.4em; }
+.bamen-song-btn {
+  display: inline-flex; flex-direction: column; gap: 2px; max-width: 100%;
+  padding: 12px 22px; border-radius: 18px;
+  background: var(--sasa-deep); color: var(--paper); text-decoration: none;
+}
+.bamen-song-btn:hover { background: var(--kaede); color: var(--paper); }
+.bamen-song-main { font-family: var(--font-display); font-weight: 900; font-size: 17px; letter-spacing: .04em; line-height: 1.5; }
+.bamen-song-sub { font-size: 13px; opacity: .92; line-height: 1.5; }
+
+/* 6 名場面のないパンダの案内 */
+.bamen-jump-note { margin: 14px 0 0; font-size: 15px; color: var(--sumi-soft); }
+
+/* 7 特集の章立て */
+.tokushu-toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 auto 26px; }
+.tokushu-toc a {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 14px; border-radius: 999px; border: 2px solid var(--line);
+  background: var(--kami-light, #FAF6EE); color: var(--sumi); text-decoration: none;
+  font-family: var(--font-display); font-weight: 700; font-size: 15px;
+}
+.tokushu-toc a:hover { border-color: var(--kaede); color: var(--kaede); }
+.tokushu-toc small { font-size: 13px; color: var(--sumi-soft); }
+.tokushu-chapter { margin: 40px auto 6px; font-family: var(--font-display); font-weight: 900; font-size: 22px; letter-spacing: .04em; line-height: 1.5; }
+.tokushu-toc + .tokushu-chapter { margin-top: 0; }
+.tokushu-chapter-text + .video-grid { margin-bottom: 8px; }
+.tokushu-chapter small { display: block; font-size: 14px; font-weight: 700; color: var(--sumi-soft); letter-spacing: 0; }
+.tokushu-chapter-text { margin: 0 auto 18px; font-size: 16px; }
+.bamen-song-main .nowrap, .bamen-jump-note .nowrap { display: inline-block; white-space: nowrap; }  /* phrase.js の<wbr>でも折れないよう、ひとかたまりにする */

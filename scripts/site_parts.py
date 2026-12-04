@@ -11,6 +11,7 @@ YOUTUBE = "https://www.youtube.com/channel/UCfALH0tKUgs-XsL-Xhwvj6A"
 # (表示名, ルートからのパス)
 MENU = [
     ("名場面", "bamen/"),
+    ("特集", "tokushu/fuuhin-shiikuin.html"),  # 2026-12-04 健診の直し7。特集が2本以上になったら一覧(bamen/#tokushu)へ向ける
     ("年表", "index.html#nenpyo"),
     ("個体別アルバム", "index.html#album"),
     ("テーマ別に見る", "meiba-shu.html"),
