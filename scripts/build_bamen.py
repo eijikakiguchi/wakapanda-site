@@ -133,6 +133,9 @@ def panda_groups(scenes):
             continue
         g = [x for x in scenes if x["pandas"] == [name]]
         groups.append((PANDAS[name][2], f"{name}({PANDAS[name][0]})の名場面", name, [PANDAS[name][2]], g))
+    # 双子の桜浜・桃浜が2頭いっしょの場面(どちらがどちらかは書かない・2026-12-06 追加)
+    groups.append(("ouhin-touhin", "桜浜(おうひん)と桃浜(とうひん)の名場面", "桜浜と桃浜", ["ouhin", "touhin"],
+                   [x for x in scenes if set(x["pandas"]) == {"桜浜", "桃浜"}]))
     placed = sum(len(g[4]) for g in groups)
     assert placed == len(scenes), f"欄に入らない場面がある: {placed}/{len(scenes)}"
     return [(k, t, l, f, sorted(g, key=order_key)) for k, t, l, f, g in groups if g]
