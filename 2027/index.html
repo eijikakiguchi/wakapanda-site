@@ -18,7 +18,7 @@
 <style>
 :root{--red:#c8322a;--gold:#c99a3b;--ink:#4a3422;--paper:#fffaf2;--soft:#f7ecdc}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Zen Maru Gothic",sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;font-size:17px;padding-bottom:96px}
+body{font-family:"Zen Maru Gothic",sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;font-size:17px;padding-bottom:24px}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:640px;margin:0 auto;padding:0 20px}
 /* ひらき */
@@ -62,7 +62,8 @@ section.ch{padding:44px 0 8px}
 .bar .t small{display:block;font-weight:500;color:#8a7560}
 .bar progress{width:100%;height:6px;accent-color:var(--red)}
 /* MV */
-.mv{max-width:360px;margin:30px auto 0;text-align:center}
+.mv{max-width:360px;margin:26px auto 0;text-align:center}
+.mv .play{margin-top:18px;font-size:17px;padding:16px 22px;white-space:nowrap}
 .mv h2{font-size:20px;font-weight:900;margin:0 0 4px}
 .mv p{font-size:14px;margin:0 0 12px}
 .mvbox{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 6px 18px rgba(74,52,34,.18)}
@@ -79,12 +80,10 @@ section.ch{padding:44px 0 8px}
   <div class="year">2027 未年</div>
   <h1>あけまして<br>おめでとうございます</h1>
   <img src="img/hero.png" alt="ひつじが柵を跳んでいく。最後の1匹はパンダ" width="900" height="600">
-  <p>わが家の2026年を、<br>歌と写真でふり返りました。<br>音が出ます。よかったら聞きながらどうぞ。</p>
-  <button class="play" id="bigPlay" type="button"><span class="ico"></span><span class="lbl">歌を流す(約3分)</span></button>
+  <p>わが家の2026年を、<br>歌と写真のミュージックビデオにしました。<br>音が出ます。よかったらご覧ください。</p>
   <div class="mv" id="mv">
-    <h2>ミュージックビデオ</h2>
-    <p>写真といっしょに見るなら、こちら(約3分)</p>
-    <div class="mvbox" id="mvbox"><button type="button" id="mvBtn" aria-label="ミュージックビデオを再生"><img src="img/mv_poster.jpg" alt="ミュージックビデオ「ひつじを数えても」" width="540" height="960"><span></span></button></div>
+    <div class="mvbox" id="mvbox"><button type="button" id="mvBtn" aria-label="ミュージックビデオを再生"><img src="img/mv_poster.jpg" alt="ミュージックビデオ「ひつじを数えても」" width="540" height="960"></button></div>
+    <button class="play" id="mvPlay" type="button"><span class="ico"></span><span class="lbl">ミュージックビデオを見る(約3分)</span></button>
   </div>
 </header>
 
@@ -182,21 +181,8 @@ section.ch{padding:44px 0 8px}
 
 </main>
 
-<div class="bar" aria-label="歌の再生">
-  <button id="barBtn" type="button" aria-label="再生"><svg id="barIco" width="20" height="20" viewBox="0 0 20 20" fill="#fff"><path d="M5 3l12 7-12 7z"/></svg></button>
-  <div class="t">ひつじを数えても<small>わが家のあけおめソング</small><progress id="prog" max="1" value="0"></progress></div>
-</div>
-
-<audio id="song" src="audio/song.mp3" preload="none"></audio>
 <script>
-(()=>{const a=document.getElementById('song'),big=document.getElementById('bigPlay'),btn=document.getElementById('barBtn'),ico=document.getElementById('barIco'),pr=document.getElementById('prog');
-const PLAY='<path d="M5 3l12 7-12 7z"/>',PAUSE='<path d="M4 3h4v14H4zM12 3h4v14h-4z"/>';
-function sync(){const on=!a.paused;ico.innerHTML=on?PAUSE:PLAY;btn.setAttribute('aria-label',on?'一時停止':'再生');big.classList.toggle('on',on);big.querySelector('.lbl').textContent=on?'一時停止':'歌を流す(約3分)';}
-function toggle(){a.paused?a.play():a.pause();}
-big.addEventListener('click',toggle);btn.addEventListener('click',toggle);
-a.addEventListener('play',sync);a.addEventListener('pause',sync);a.addEventListener('ended',sync);
-a.addEventListener('timeupdate',()=>{if(a.duration)pr.value=a.currentTime/a.duration;});})();
-(()=>{const ID='IB7ZNdcF658',b=document.getElementById('mvBtn');b.addEventListener('click',()=>{const a=document.getElementById('song');if(!a.paused)a.pause();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+ID+'?autoplay=1&playsinline=1&rel=0';f.title='ミュージックビデオ「ひつじを数えても」';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;document.getElementById('mvbox').replaceChildren(f);});})();
+(()=>{const ID='IB7ZNdcF658',b=document.getElementById('mvBtn'),pb=document.getElementById('mvPlay');function go(){pb.style.display='none';const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+ID+'?autoplay=1&playsinline=1&rel=0';f.title='ミュージックビデオ「ひつじを数えても」';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;document.getElementById('mvbox').replaceChildren(f);}b.addEventListener('click',go);pb.addEventListener('click',go);})();
 </script>
 </body>
 </html>
