@@ -93,3 +93,14 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { run(); });
   else run();
 })();
+/* トップと場面ページ(body.dareni)だけ: 場面を差し替えたときも、文節で改行しなおす */
+(function () {
+  if (!window.wakapandaPhrase || !document.querySelector(".dareni")) return;
+  new MutationObserver(function (ms) {
+    ms.forEach(function (m) {
+      var t = m.target; if (t.nodeType !== 1 || !t.isConnected || t.closest("w-ph,.player")) return;
+      if (t.dataset.ph && !t.querySelector("w-ph")) { delete t.dataset.ph; window.wakapandaPhrase(t.parentElement); }
+      else if (!t.dataset.ph) window.wakapandaPhrase(t);
+    });
+  }).observe(document.documentElement, { childList: true, subtree: true });
+})();

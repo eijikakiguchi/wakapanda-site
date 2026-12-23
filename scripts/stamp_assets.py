@@ -16,8 +16,8 @@ import re
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", "_旧版", "data", "scripts", "img", "node_modules"}
-REF = re.compile(r'((?:href|src)=")((?:\.\./)*(?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")')
+SKIP_DIRS = {".git", "_旧版", "data", "scripts", "img", "node_modules", "2027"}  # 2027=年賀状のページ(別のつくり)
+REF = re.compile(r'((?:href|src)=")((?:\.\./|/)*(?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")')
 
 
 GA_ID = "G-XVNDLS1TKE"
@@ -47,7 +47,7 @@ def main() -> None:
         text = html.read_text(encoding="utf-8")
 
         def repl(m):
-            target = (html.parent / m.group(2)).resolve()
+            target = (BASE / m.group(2)[1:] if m.group(2).startswith("/") else html.parent / m.group(2)).resolve()  # 404.html だけ「/」から書く
             if not target.exists():
                 return m.group(0)
             return f"{m.group(1)}{m.group(2)}?v={file_hash(target)}{m.group(3)}"
