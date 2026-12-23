@@ -1,0 +1,258 @@
+{
+ "_説明": "トップ(だれに会いますか)と場面ページの見せ方。scripts/build_bamen.py が読む。right=再生ボタンを右下へ(左下だと顔にかかる場面)・crop=写真の上に文字が焼きこまれているので少し拡大して隠す・first=その子を選んだとき最初に出す場面・pick=「ねんね」「もぐもぐ」の場面(その子がしている場面だけ)・koroMama=良浜もころんとしている場面・album=場面が少ない子に足す動画(まるごと1本。title はこのサイトでの短い題。日付と長さは data/archive.json から・koukai=撮影日があやしいので「◯年◯月公開」とだけ出す)",
+ "first": {
+  "楓浜": "2021-12-18-dakko-yagura",
+  "良浜": "2021-10-22-hashigo-shiba",
+  "結浜": "2025-05-31-koori-bed",
+  "彩浜": "2025-06-27-sasa-mogumogu",
+  "永明": "2020-12-20-komado-eimei"
+ },
+ "album": {
+  "永明": [
+   {
+    "id": "MUntqogqy8g",
+    "title": "急に会えた日の永明さん"
+   },
+   {
+    "id": "WZ34kLNOucA",
+    "title": "永明さんの世界へご招待"
+   },
+   {
+    "id": "I4qWK8Mfhw4",
+    "title": "父の日、永明さんにありがとう"
+   },
+   {
+    "id": "aiTeOqRl_yQ",
+    "title": "人だかりの前で、永明さんのモデルウォーク"
+   },
+   {
+    "id": "wS3mzn9L0Vo",
+    "title": "バレンタインの日、楽しそうに食べる永明さん"
+   }
+  ],
+  "桜浜": [
+   {
+    "id": "VflyBQO1ELs",
+    "title": "桜浜、このあと急に変わります"
+   },
+   {
+    "id": "V7BHHh52F7s",
+    "title": "バックヤードの桜浜、ドアップでごあいさつ"
+   },
+   {
+    "id": "KVJnG6LnfPE",
+    "title": "急に考えだした桜浜、にぎやかなパーティー",
+    "koukai": 1
+   },
+   {
+    "id": "rsicOabEvaI",
+    "title": "桜浜を見ていると、つい笑ってしまう"
+   },
+   {
+    "id": "GOJll0L89VI",
+    "title": "桜浜のファンサービス"
+   }
+  ],
+  "桃浜": [
+   {
+    "id": "vMvLtCA-GXw",
+    "title": "桃浜と飼育員さんのかけあい"
+   },
+   {
+    "id": "Udd25_tbB0U",
+    "title": "桃浜のファンサービスに、子どもたちが大よろこび"
+   },
+   {
+    "id": "67a70Zg9Q7o",
+    "title": "桃浜、寝起きのガオー"
+   },
+   {
+    "id": "z0_NYabVSdc",
+    "title": "桃浜、寝起きのソロライブ"
+   },
+   {
+    "id": "rh6QZwnRc2M",
+    "title": "ぬいぐるみみたいな桃浜、どう動く?"
+   }
+  ]
+ },
+ "right": [
+  "2021-03-14-negao",
+  "2021-06-03-sakadachi",
+  "2021-06-28-take-korokoro",
+  "2021-07-06-mama-amagami",
+  "2021-08-05-hanasaki",
+  "2021-10-09-mama-onaka-aomuke",
+  "2021-10-21-mama-hiza",
+  "2021-10-22-komado",
+  "2021-11-19-mama-gyu",
+  "2021-12-19-mama-senaka",
+  "2021-12-25-mama-suberidai",
+  "2021-12-31-suberidai-koron",
+  "2022-01-09-suberidai-tokkumi2",
+  "2022-02-26-suberidai-jareai",
+  "2022-03-15-suberidai-kao-yose",
+  "2022-12-10-yobarete-kakeru"
+ ],
+ "crop": [
+  "2021-03-14-negao",
+  "2021-03-25-tobira-tacchi",
+  "2021-04-03-ki-nobori",
+  "2021-04-03-ki-oriru",
+  "2021-04-03-suiro-kabe",
+  "2021-04-03-suiro-oriru",
+  "2021-04-17-dakarete-hakobare",
+  "2021-04-27-jareai",
+  "2021-04-30-eda-sos",
+  "2021-05-20-maruta-gorori",
+  "2021-06-03-sakadachi",
+  "2021-06-24-junyu-neochi",
+  "2021-07-06-sakasa-zuri",
+  "2021-07-31-hana-hana",
+  "2021-08-05-mama-mitsumeru",
+  "2021-08-28-backdrop",
+  "2021-10-21-ato-tokotoko",
+  "2021-10-21-hajimete-no-soto",
+  "2021-10-21-mama-dakitsuki",
+  "2021-10-21-mama-hiza",
+  "2021-10-21-mama-maruta",
+  "2021-10-22-ashimoto-dakiage",
+  "2021-10-22-hashigo-nobori",
+  "2021-10-22-hashigo-shiba",
+  "2021-10-22-komado",
+  "2021-10-22-nesho-he",
+  "2021-10-22-suberidai-dakko",
+  "2021-10-28-oite-oriru",
+  "2021-10-30-buranko",
+  "2021-10-30-osouji",
+  "2021-10-30-shigamitsuku",
+  "2021-11-04-tsukamattenigeru",
+  "2021-11-07-nadare",
+  "2021-11-16-osanpo",
+  "2021-11-19-zuruzuru",
+  "2021-11-20-yagura-dakko",
+  "2021-11-22-gorogoro-1sai",
+  "2021-12-25-oikakeru",
+  "2022-01-09-dai-jareai",
+  "2022-01-09-dai-kumiuchi",
+  "2022-01-09-daite-agaru",
+  "2022-01-09-daki-hakobu",
+  "2022-01-09-daki-orosu",
+  "2022-01-09-hashigo-nobori-oyako",
+  "2022-01-09-kao-yose",
+  "2022-01-09-maru-nobori",
+  "2022-01-09-neya-iriguchi",
+  "2022-01-09-sasa-dai",
+  "2022-01-09-sasa-narabe",
+  "2022-01-09-suberidai-hitori",
+  "2022-01-09-suberidai-tokkumi1",
+  "2022-01-09-suberidai-tokkumi2",
+  "2022-01-09-suberidai-ue",
+  "2022-01-09-suberidai-yobu",
+  "2022-01-09-te-nobasu",
+  "2022-01-09-tonari",
+  "2022-01-23-hikido",
+  "2022-01-29-tobira",
+  "2022-02-01-gorori",
+  "2022-02-05-suberidai",
+  "2022-03-15-onaji-pose",
+  "2022-03-19-buranko-poton",
+  "2022-03-19-gyakuhoukou",
+  "2022-04-09-jareai-5ka",
+  "2022-04-11-saigo-no-hi",
+  "2022-04-14-komado-take",
+  "2022-04-14-tsumiki",
+  "2022-04-21-iwa-korokoro",
+  "2022-07-29-eda-nobori",
+  "2022-07-29-iwa-aruku",
+  "2022-07-29-maru-aruku",
+  "2022-07-29-maru-suwaru",
+  "2022-07-29-sasa-daki",
+  "2022-07-29-sasa-tsukamu",
+  "2022-07-29-tsuro-toujou",
+  "2022-10-08-nekaeri-ochi",
+  "2024-01-05-tobira-banzai",
+  "2024-12-07-iwa-nemuri",
+  "2025-05-18-take-kawa",
+  "2025-05-25-dai-nobori",
+  "2025-05-25-gohan-narabe",
+  "2025-05-25-hashigo",
+  "2025-05-25-sumi-taberu",
+  "2025-05-25-take-moguri",
+  "2025-05-25-tsutsuji-iwa1"
+ ],
+ "pick": {
+  "nene": {
+   "楓浜": [
+    "2021-03-14-negao",
+    "2021-04-17-dakarete-hakobare",
+    "2021-04-27-negao-shita",
+    "2021-11-19-soba-de-nemuru",
+    "2021-12-10-nemui-kaishu",
+    "2021-12-10-yagura-noboru",
+    "2022-01-03-mama-ooikabusaru",
+    "2022-01-05-yokogi-soine",
+    "2024-12-07-iwa-nemuri"
+   ],
+   "良浜": [
+    "2021-06-24-junyu-neochi",
+    "2021-07-13-mama-kao-nameru",
+    "2021-08-05-mama-mitsumeru",
+    "2021-12-18-mezamashi-mama",
+    "2021-12-25-sakasama",
+    "2022-01-05-yokogi-soine"
+   ],
+   "結浜": [
+    "2025-05-31-koori-bed"
+   ]
+  },
+  "mogu": {
+   "楓浜": [
+    "2021-07-13-junyu",
+    "2021-07-24-aomuke-take",
+    "2021-09-18-sofa-suwari",
+    "2021-11-20-otete-ageru",
+    "2021-12-11-ringo",
+    "2022-01-09-suberidai-hitori",
+    "2022-02-01-ninjin",
+    "2022-07-29-sasa-daki",
+    "2022-11-26-komado-oyatsu",
+    "2025-05-18-take-kawa",
+    "2025-05-25-gohan-narabe"
+   ],
+   "良浜": [
+    "2021-04-30-mama-sasa",
+    "2021-05-20-maruta-gorori",
+    "2021-10-21-mama-hiza",
+    "2021-10-22-suberidai-dakko",
+    "2021-10-30-buranko",
+    "2021-12-19-suberidai-mama",
+    "2022-01-09-suberidai-ue",
+    "2025-04-27-take-kuwaeru"
+   ],
+   "結浜": [
+    "2020-12-30-garasu-yokogao"
+   ],
+   "彩浜": [
+    "2020-12-30-tosshu-sasa",
+    "2025-05-25-sumi-taberu",
+    "2025-06-27-sasa-mogumogu"
+   ],
+   "桜浜": [
+    "2021-03-06-hashira-futari"
+   ],
+   "桃浜": [
+    "2021-03-06-hashira-futari"
+   ]
+  }
+ },
+ "koroMama": [
+  "2021-10-02-yuka-jareai",
+  "2021-10-09-deck-jareai",
+  "2021-11-07-nadare",
+  "2021-11-22-gorogoro-1sai",
+  "2021-12-31-mama-koron",
+  "2022-01-01-hashira-kumiai",
+  "2022-01-09-suberidai-tokkumi1"
+ ]
+}

@@ -1,4 +1,4 @@
-"""全ページ共通のヘッダー・フッター(2026-11-24 紙の雰囲気にそろえる)。
+"""全ページ共通のヘッダー・フッター(見た目は css/hamake.css・2026-12-22)。
 
 トップ(index.html)と同じメニューを、下層ページでも同じ形で出す。
 使い方: from site_parts import site_header, site_footer
@@ -11,9 +11,9 @@ YOUTUBE = "https://www.youtube.com/channel/UCfALH0tKUgs-XsL-Xhwvj6A"
 # (表示名, ルートからのパス)
 MENU = [
     ("名場面", "bamen/"),
-    ("特集", "tokushu/fuuhin-shiikuin.html"),  # 2026-12-04 健診の直し7。特集が2本以上になったら一覧(bamen/#tokushu)へ向ける
-    ("年表", "index.html#nenpyo"),
-    ("個体別アルバム", "index.html#album"),
+    ("特集", "bamen/#tokushu"),  # 特集が5本になったので一覧へ(2026-12-22)
+    ("年表", "omoide.html#nenpyo"),
+    ("個体別アルバム", "omoide.html#album"),
     ("テーマ別に見る", "meiba-shu.html"),
     ("楓浜ものがたり", "fuuhin-monogatari.html"),
     ("記念日カレンダー", "kinenbi-calendar.html"),
@@ -45,13 +45,14 @@ def site_footer(up: str = "") -> str:
     <a href="{up}policy.html">運営ポリシー</a>
     <a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a>
   </nav>
+  <p class="footer-copy no-ph">個人が運営するファンのサイトです。<span class="nowrap">アドベンチャーワールドの</span><span class="nowrap">公式サイトではありません。</span></p>
   <p class="footer-copy">© 和歌ぱんだ — 掲載の映像・写真はすべて運営者が撮影したものです。</p>
 </footer>
 <script src="{up}js/site.js" defer></script>"""
 
 
 def stamp(up: str, slug: str, name: str = "") -> str:
-    """個体の丸写真を切手にした飾り(トップの手紙と同じ部品)。"""
+    """個体の丸写真(黒い耳つき・css/hamake.css)。"""
     cap = f'<span class="stamp-name">{name}</span>' if name else ""
     return (f'<div class="hero-stamp" aria-hidden="true"><span class="stamp">'
             f'<img src="{up}img/top/peek/{slug}.jpg" alt="" width="360" height="360"></span>{cap}</div>')

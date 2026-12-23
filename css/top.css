@@ -379,3 +379,23 @@ html { overflow-x: clip; }
 
 .stamp-link { display: grid; justify-items: center; gap: inherit; text-decoration: none; color: inherit; }
 .stamps-note { margin: 10px auto 0; max-width: 300px; text-align: center; font-size: .82rem; color: var(--sumi-soft); line-height: 1.7; }
+
+/* =====================================================================
+   思い出のページ(omoide.html・2026-12-22): 新しいトップ(css/hamake.css)と同じ色と文字に。文字は16px以上
+   ===================================================================== */
+:root{--kami:#fff;--kami-light:#fff;--kami-deep:#E9F4D6;--sumi:#17181A;--sumi-soft:#4A4D50;--sasa:#4C7A17;--kaede:#F87AB0;--line:rgba(23,24,26,.2);--noise:none;
+--font-maru:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif;--font-body:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif;--disp:"Mochiy Pop One","Hiragino Maru Gothic ProN",sans-serif}
+body{font-size:17px;font-weight:500;line-height:1.8}
+:focus-visible{outline:4px solid #1D63C4}
+h1,h2,.brand,.year-big,.badge-years{font-family:var(--disp)!important;font-weight:400!important;letter-spacing:0!important}
+.site-header{padding:8px 16px}
+.site-nav,.site-nav a,.menu-btn,.hero-eyebrow,.hero-note,.hero-tip,.skip,.scroll-cue,.stamp-name,.stamps-note,.loader-text,.site-footer,.site-footer nav,.footer-copy,main small,main p,main time,main a,.year-nav a{font-size:max(16px,1em);letter-spacing:0}
+.menu-btn{min-height:44px;background:var(--sumi);color:#fff;border:0;padding:0 20px}
+.site-nav a{min-height:44px;display:flex;align-items:center}
+.hero-copy{background:rgba(255,255,255,.94);box-shadow:0 0 24px 18px rgba(255,255,255,.94)}
+.tegami{background-color:#fff;background-image:none;border:9px solid var(--sumi);border-radius:34px;box-shadow:none}
+.tegami::before,.tegami::after{content:"";position:absolute;z-index:-1;top:-44px;width:20%;max-width:120px;aspect-ratio:1;border-radius:50%;background:var(--sumi)}
+.tegami::before{left:3%;right:auto}.tegami::after{right:3%;left:auto}
+.tegami-stage{z-index:0}
+/* 思い出ページの文字も16px以上に(2026-12-22) */
+.nenpyo-head p,.year-big small,.ev-text p,.ev-text a,.ev-link,.shinsaku-lead,.shinsaku-card,main .shinsaku-card *,.album-lead,.album-list small,.card p,main .btn,.btn,.tile-pop p{font-size:16px}
